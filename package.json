@@ -238,7 +238,7 @@
   },
   "devDependencies": {
     "@types/node": "^26.6.11",
-    "@types/vscode": "^1.107.0",
+    "@types/vscode": "^1.150.0",
     "@vscode/vsce": "^4.0.0",
     "esbuild": "^0.28.1",
     "typescript": "^7.0.2",
